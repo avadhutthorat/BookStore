@@ -1,9 +1,9 @@
-import { user } from '../user/userTypes'
+import { Types } from 'mongoose'
 
 export interface Book {
   _id: string
   title: string
-  author: user
+  author: Types.ObjectId
   genre: string
   coverImage: string
   file: string
