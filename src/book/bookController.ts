@@ -25,7 +25,7 @@ const createBook = async (
     const newBook = await bookModel.create({
       title,
       genre,
-      author: req.userId,
+      author: req.userId as string,
       coverImage: coverImageUploadeResult?.secure_url,
       file: bookUploadResult?.secure_url,
     });
